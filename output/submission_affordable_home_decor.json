@@ -1,0 +1,290 @@
+[
+  {
+    "username": "plumbing_diy_skip",
+    "bio": "Home plumbing repairs and upgrades that homeowners can tackle themselves. Saving thousands on contractor bills.",
+    "content_style_tags": [
+      "Tools & Hardware",
+      "Home"
+    ],
+    "projected_score": 96.93,
+    "metrics": {
+      "gpm": 12,
+      "demographics": {
+        "age_ranges": [
+          "35-44",
+          "45-54"
+        ],
+        "gender_pct": 8833,
+        "major_gender": "MALE"
+      },
+      "avg_views_30d": 1869676,
+      "total_gmv_30d": 183081,
+      "follower_count": 242361,
+      "engagement_rate": 0.04
+    },
+    "scores": {
+      "semantic_score": 0.599,
+      "projected_score": 96.93,
+      "final_score": 0.7477
+    }
+  },
+  {
+    "username": "paint_pro_tips_mick",
+    "bio": "Interior and exterior painting techniques, roller and brush tips, and color selection advice for flawless finish results.",
+    "content_style_tags": [
+      "Tools & Hardware",
+      "Home"
+    ],
+    "projected_score": 87.38,
+    "metrics": {
+      "gpm": 23,
+      "demographics": {
+        "age_ranges": [
+          "35-44",
+          "45-54",
+          "55+"
+        ],
+        "gender_pct": 8177,
+        "major_gender": "FEMALE"
+      },
+      "avg_views_30d": 564078,
+      "total_gmv_30d": 53750,
+      "follower_count": 1142592,
+      "engagement_rate": 0.1
+    },
+    "scores": {
+      "semantic_score": 0.6206,
+      "projected_score": 87.38,
+      "final_score": 0.7224
+    }
+  },
+  {
+    "username": "mid_century_milo",
+    "bio": "Mid-century modern interior design, vintage furniture hunting, and creating timeless spaces with retro flair.",
+    "content_style_tags": [
+      "Home",
+      "Tools & Hardware"
+    ],
+    "projected_score": 82.97,
+    "metrics": {
+      "gpm": 23,
+      "demographics": {
+        "age_ranges": [
+          "25-34",
+          "35-44"
+        ],
+        "gender_pct": 7668,
+        "major_gender": "FEMALE"
+      },
+      "avg_views_30d": 855938,
+      "total_gmv_30d": 23644,
+      "follower_count": 1707456,
+      "engagement_rate": 0.09
+    },
+    "scores": {
+      "semantic_score": 0.6335,
+      "projected_score": 82.97,
+      "final_score": 0.6934
+    }
+  },
+  {
+    "username": "small_space_living_lee",
+    "bio": "Maximizing tiny apartments and studio spaces. Clever storage solutions, multifunctional furniture, and smart layouts.",
+    "content_style_tags": [
+      "Home"
+    ],
+    "projected_score": 90.2,
+    "metrics": {
+      "gpm": 40,
+      "demographics": {
+        "age_ranges": [
+          "35-44",
+          "45-54",
+          "55+"
+        ],
+        "gender_pct": 9247,
+        "major_gender": "FEMALE"
+      },
+      "avg_views_30d": 321751,
+      "total_gmv_30d": 31445,
+      "follower_count": 1854255,
+      "engagement_rate": 0.07
+    },
+    "scores": {
+      "semantic_score": 0.7092,
+      "projected_score": 90.2,
+      "final_score": 0.6712
+    }
+  },
+  {
+    "username": "garage_org_hal",
+    "bio": "Garage organization systems, wall storage solutions, and workshop layout planning for optimal space utilization.",
+    "content_style_tags": [
+      "Tools & Hardware",
+      "Home"
+    ],
+    "projected_score": 75.57,
+    "metrics": {
+      "gpm": 13,
+      "demographics": {
+        "age_ranges": [
+          "18-24",
+          "25-34"
+        ],
+        "gender_pct": 5623,
+        "major_gender": "FEMALE"
+      },
+      "avg_views_30d": 791397,
+      "total_gmv_30d": 7616,
+      "follower_count": 236829,
+      "engagement_rate": 0.09
+    },
+    "scores": {
+      "semantic_score": 0.6234,
+      "projected_score": 75.57,
+      "final_score": 0.6392
+    }
+  },
+  {
+    "username": "home_office_setup_pam",
+    "bio": "Ergonomic home office design, productivity setups, and desk organization for remote workers who want to level up.",
+    "content_style_tags": [
+      "Home",
+      "Food & Beverage"
+    ],
+    "projected_score": 83.86,
+    "metrics": {
+      "gpm": 19,
+      "demographics": {
+        "age_ranges": [
+          "18-24",
+          "25-34"
+        ],
+        "gender_pct": 6805,
+        "major_gender": "FEMALE"
+      },
+      "avg_views_30d": 1198299,
+      "total_gmv_30d": 45459,
+      "follower_count": 1777068,
+      "engagement_rate": 0.05
+    },
+    "scores": {
+      "semantic_score": 0.5805,
+      "projected_score": 83.86,
+      "final_score": 0.606
+    }
+  },
+  {
+    "username": "cozy_home_eleanor",
+    "bio": "Cozy home decor and living room inspo. I help you make any space feel warm, lived-in, and beautiful.",
+    "content_style_tags": [
+      "Home"
+    ],
+    "projected_score": 72,
+    "metrics": {
+      "gpm": 6.1,
+      "demographics": {
+        "age_ranges": [
+          "25-34",
+          "35-44"
+        ],
+        "gender_pct": 6900,
+        "major_gender": "FEMALE"
+      },
+      "avg_views_30d": 195000,
+      "total_gmv_30d": 12000,
+      "follower_count": 87000,
+      "engagement_rate": 0.11
+    },
+    "scores": {
+      "semantic_score": 0.7031,
+      "projected_score": 72,
+      "final_score": 0.5832
+    }
+  },
+  {
+    "username": "bathroom_reno_tips_sue",
+    "bio": "Bathroom renovation guides, tile trends, and budget-friendly updates that make a big impact without full gut jobs.",
+    "content_style_tags": [
+      "Home"
+    ],
+    "projected_score": 79.38,
+    "metrics": {
+      "gpm": 11,
+      "demographics": {
+        "age_ranges": [
+          "35-44",
+          "45-54"
+        ],
+        "gender_pct": 6620,
+        "major_gender": "FEMALE"
+      },
+      "avg_views_30d": 199845,
+      "total_gmv_30d": 7526,
+      "follower_count": 1028348,
+      "engagement_rate": 0.15
+    },
+    "scores": {
+      "semantic_score": 0.6298,
+      "projected_score": 79.38,
+      "final_score": 0.5765
+    }
+  },
+  {
+    "username": "electrical_safe_pat",
+    "bio": "Basic home electrical projects, outlet replacement guides, and smart home wiring tutorials done safely and legally.",
+    "content_style_tags": [
+      "Tools & Hardware"
+    ],
+    "projected_score": 80.69,
+    "metrics": {
+      "gpm": 19,
+      "demographics": {
+        "age_ranges": [
+          "18-24",
+          "25-34"
+        ],
+        "gender_pct": 8756,
+        "major_gender": "MALE"
+      },
+      "avg_views_30d": 1307968,
+      "total_gmv_30d": 52281,
+      "follower_count": 1254844,
+      "engagement_rate": 0.11
+    },
+    "scores": {
+      "semantic_score": 0.5899,
+      "projected_score": 80.69,
+      "final_score": 0.5738
+    }
+  },
+  {
+    "username": "diy_furniture_flip_jo",
+    "bio": "Upcycling thrifted furniture with paint, new hardware, and creative techniques. Sustainable home makeovers on a budget.",
+    "content_style_tags": [
+      "Home",
+      "Tools & Hardware"
+    ],
+    "projected_score": 60.66,
+    "metrics": {
+      "gpm": 15,
+      "demographics": {
+        "age_ranges": [
+          "18-24",
+          "55+"
+        ],
+        "gender_pct": 7456,
+        "major_gender": "FEMALE"
+      },
+      "avg_views_30d": 1436898,
+      "total_gmv_30d": 2076,
+      "follower_count": 629580,
+      "engagement_rate": 0.11
+    },
+    "scores": {
+      "semantic_score": 0.701,
+      "projected_score": 60.66,
+      "final_score": 0.5649
+    }
+  }
+]

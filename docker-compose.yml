@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: roc_pgvector
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: roc
+      POSTGRES_PASSWORD: roc
+      POSTGRES_DB: roc
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+volumes:
+  pgdata:
